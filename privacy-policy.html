@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MediRappel — Politique de confidentialité / Privacy Policy / سياسة الخصوصية</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; line-height: 1.6; color: #1d2433; }
+  h1 { font-size: 1.6rem; } h2 { font-size: 1.2rem; margin-top: 2rem; }
+  nav a { margin-inline-end: 12px; }
+  section { border-top: 1px solid #dde3ee; margin-top: 32px; padding-top: 8px; }
+  [dir="rtl"] { text-align: right; }
+  .muted { color: #5b6577; font-size: .9rem; }
+</style>
+</head>
+<body>
+<h1>MediRappel</h1>
+<p class="muted">Dernière mise à jour / Last updated / آخر تحديث : 2026-12-05</p>
+<nav><a href="#fr">Français</a><a href="#en">English</a><a href="#ar">العربية</a></nav>
+
+<section id="fr" lang="fr">
+<h1>Politique de confidentialité</h1>
+<p>MediRappel est une application de rappel et de suivi de prise de médicaments conçue <strong>« local-first »</strong> : vos données de santé restent sur votre téléphone. Le développeur n'exploite <strong>aucun serveur</strong> et ne reçoit <strong>aucune</strong> de vos données.</p>
+
+<h2>1. Données traitées sur votre appareil</h2>
+<ul>
+  <li><strong>Identité Google</strong> (identifiant de compte, nom, adresse e-mail, photo de profil), uniquement pour séparer les données de chaque compte sur l'appareil.</li>
+  <li><strong>Données de santé</strong> que vous saisissez : profils familiaux, médicaments, dosages, horaires, historique des prises, stocks, boîtes scannées (numéro de lot, date de péremption), photos de médicaments.</li>
+</ul>
+<p>Ces données sont stockées dans une base de données <strong>chiffrée</strong> (SQLCipher) dont la clé est protégée par le Keystore Android. La sauvegarde automatique Android et le transfert d'appareil à appareil sont désactivés pour ces données.</p>
+
+<h2>2. Données qui quittent l'appareil</h2>
+<ul>
+  <li><strong>Connexion Google</strong> : effectuée par Google (Google Sign-In / Credential Manager), selon la <a href="https://policies.google.com/privacy">Politique de confidentialité de Google</a>.</li>
+  <li><strong>Sauvegarde Google Drive (facultative, à votre initiative)</strong> : la sauvegarde est chiffrée sur votre téléphone (AES-256-GCM, clé dérivée de votre phrase secrète) <em>avant</em> l'envoi, puis stockée dans l'espace caché réservé à l'application (<code>appDataFolder</code>) de <strong>votre propre</strong> Google Drive. Ni le développeur ni Google ne peuvent la lire sans votre phrase secrète. Seule l'autorisation limitée <code>drive.appdata</code> est demandée.</li>
+  <li><strong>Catalogue de médicaments (facultatif)</strong> : la Nomenclature algérienne publique est téléchargée depuis GitHub Pages. Aucune donnée personnelle n'est envoyée ; comme pour tout site web, l'hébergeur voit votre adresse IP.</li>
+  <li><strong>Lecture de codes-barres</strong> : l'analyse de l'image est faite sur l'appareil par Google ML Kit. Les images ne sont pas envoyées. ML Kit peut transmettre à Google des informations techniques (modèle d'appareil, version du système, codes d'erreur) à des fins de diagnostic, selon la <a href="https://developers.google.com/ml-kit/android-data-disclosure">déclaration de données ML Kit</a>.</li>
+</ul>
+<p>MediRappel ne contient <strong>ni publicité, ni outil d'analyse, ni traceur</strong>, et ne vend ni ne partage vos données.</p>
+
+<h2>3. Autorisations</h2>
+<ul>
+  <li><strong>Notifications et alarmes exactes</strong> : afficher vos rappels à l'heure. Sans alarme exacte, les rappels peuvent être légèrement décalés.</li>
+  <li><strong>Caméra</strong> : scanner le code-barres d'une boîte, uniquement quand vous ouvrez le scanner.</li>
+  <li><strong>Internet</strong> : connexion Google, sauvegarde Drive, téléchargement du catalogue.</li>
+  <li><strong>Démarrage de l'appareil</strong> : reprogrammer les rappels après un redémarrage.</li>
+</ul>
+
+<h2>4. Conservation et suppression</h2>
+<p>Vos données restent sur l'appareil jusqu'à ce que vous les supprimiez. Dans l'application : <em>Réglages → Supprimer les données locales</em> efface définitivement toutes les données du compte sur l'appareil et annule ses rappels. Désinstaller l'application efface aussi la base locale. Pour supprimer une sauvegarde Drive : Google Drive (web) → <em>Paramètres → Gérer les applications → MediRappel → Supprimer les données d'application cachées</em>. Voir aussi la <a href="account-deletion.html">page de suppression des données</a>.</p>
+
+<h2>5. Avertissement médical</h2>
+<p>MediRappel est un outil personnel de rappel. Il ne pose aucun diagnostic et ne prescrit aucun traitement. Suivez toujours l'avis de votre médecin ou pharmacien.</p>
+
+<h2>6. Enfants</h2>
+<p>L'application n'est pas destinée aux enfants. Les profils familiaux sont gérés par l'adulte titulaire du compte.</p>
+
+<h2>7. Contact</h2>
+<p>Développeur : TAHRI Farouk — <a href="mailto:farouktahri27@gmail.com">farouktahri27@gmail.com</a></p>
+</section>
+
+<section id="en" lang="en">
+<h1>Privacy Policy</h1>
+<p>MediRappel is a <strong>local-first</strong> medication reminder and tracking app: your health data stays on your phone. The developer runs <strong>no server</strong> and receives <strong>none</strong> of your data.</p>
+<h2>1. Data processed on your device</h2>
+<ul>
+  <li><strong>Google identity</strong> (account ID, name, email, profile photo), used only to keep each account's data separate on the device.</li>
+  <li><strong>Health data</strong> you enter: family profiles, medications, dosages, schedules, intake history, stock, scanned packs (lot number, expiry date), medication photos.</li>
+</ul>
+<p>Stored in an <strong>encrypted</strong> database (SQLCipher) whose key is protected by the Android Keystore. Android auto-backup and device-to-device transfer are disabled for this data.</p>
+<h2>2. Data that leaves the device</h2>
+<ul>
+  <li><strong>Google Sign-In</strong>: performed by Google under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+  <li><strong>Google Drive backup (optional, user-initiated)</strong>: encrypted on your phone (AES-256-GCM, key derived from your passphrase) <em>before</em> upload, then stored in the hidden app folder (<code>appDataFolder</code>) of <strong>your own</strong> Google Drive. Neither the developer nor Google can read it without your passphrase. Only the limited <code>drive.appdata</code> scope is requested.</li>
+  <li><strong>Medication catalogue (optional)</strong>: the public Algerian Nomenclature is downloaded from GitHub Pages. No personal data is sent; as with any website, the host sees your IP address.</li>
+  <li><strong>Barcode scanning</strong>: images are analysed on the device by Google ML Kit and are not uploaded. ML Kit may send Google technical information (device model, OS version, error codes) for diagnostics, as described in the <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a>.</li>
+</ul>
+<p>MediRappel contains <strong>no ads, no analytics and no trackers</strong>, and never sells or shares your data.</p>
+<h2>3. Permissions</h2>
+<ul>
+  <li><strong>Notifications &amp; exact alarms</strong>: show reminders on time. Without exact alarms, reminders may be slightly delayed.</li>
+  <li><strong>Camera</strong>: scan a pack's barcode, only while the scanner is open.</li>
+  <li><strong>Internet</strong>: Google Sign-In, Drive backup, catalogue download.</li>
+  <li><strong>Run at startup</strong>: restore reminders after a reboot.</li>
+</ul>
+<h2>4. Retention and deletion</h2>
+<p>Data stays on the device until you delete it. In the app: <em>Settings → Delete local data</em> permanently erases all of the account's data on the device and cancels its reminders. Uninstalling also erases the local database. To delete a Drive backup: Google Drive (web) → <em>Settings → Manage apps → MediRappel → Delete hidden app data</em>. See also the <a href="account-deletion.html">data deletion page</a>.</p>
+<h2>5. Medical disclaimer</h2>
+<p>MediRappel is a personal reminder tool. It does not diagnose or prescribe. Always follow your doctor's or pharmacist's advice.</p>
+<h2>6. Children</h2>
+<p>The app is not directed to children. Family profiles are managed by the adult account holder.</p>
+<h2>7. Contact</h2>
+<p>Developer: TAHRI Farouk — <a href="mailto:farouktahri27@gmail.com">farouktahri27@gmail.com</a></p>
+</section>
+
+<section id="ar" lang="ar" dir="rtl">
+<h1>سياسة الخصوصية</h1>
+<p>MediRappel تطبيق لتذكير ومتابعة تناول الأدوية يعمل <strong>محلياً أولاً</strong>: بياناتك الصحية تبقى على هاتفك. المطوّر <strong>لا يشغّل أي خادم</strong> و<strong>لا يتلقّى أياً</strong> من بياناتك.</p>
+<h2>1. البيانات المعالَجة على جهازك</h2>
+<ul>
+  <li><strong>هوية Google</strong> (معرّف الحساب، الاسم، البريد الإلكتروني، صورة الملف) لفصل بيانات كل حساب على الجهاز فقط.</li>
+  <li><strong>البيانات الصحية</strong> التي تُدخلها: الملفات العائلية، الأدوية، الجرعات، المواعيد، سجل التناول، المخزون، العلب الممسوحة (رقم الدفعة وتاريخ الانتهاء)، صور الأدوية.</li>
+</ul>
+<p>تُخزَّن في قاعدة بيانات <strong>مشفّرة</strong> (SQLCipher) مفتاحها محمي بـ Android Keystore. النسخ الاحتياطي التلقائي لأندرويد والنقل بين الأجهزة معطَّلان لهذه البيانات.</p>
+<h2>2. البيانات التي تغادر الجهاز</h2>
+<ul>
+  <li><strong>تسجيل الدخول بـ Google</strong>: تتولاه Google وفق <a href="https://policies.google.com/privacy">سياسة خصوصية Google</a>.</li>
+  <li><strong>النسخ الاحتياطي على Google Drive (اختياري وبطلب منك)</strong>: تُشفَّر النسخة على هاتفك (AES-256-GCM بمفتاح مشتق من عبارتك السرية) <em>قبل</em> رفعها، ثم تُحفظ في المجلد المخفي الخاص بالتطبيق (<code>appDataFolder</code>) في Google Drive <strong>الخاص بك</strong>. لا يستطيع المطوّر ولا Google قراءتها دون عبارتك السرية. يُطلب فقط الإذن المحدود <code>drive.appdata</code>.</li>
+  <li><strong>كتالوج الأدوية (اختياري)</strong>: تُنزَّل المدوّنة الجزائرية العامة من GitHub Pages دون إرسال أي بيانات شخصية؛ ويرى المستضيف عنوان IP كأي موقع ويب.</li>
+  <li><strong>مسح الباركود</strong>: تُحلَّل الصورة على الجهاز بواسطة Google ML Kit ولا تُرفع. قد يرسل ML Kit إلى Google معلومات تقنية (طراز الجهاز، إصدار النظام، رموز الأخطاء) لأغراض التشخيص حسب <a href="https://developers.google.com/ml-kit/android-data-disclosure">إفصاح بيانات ML Kit</a>.</li>
+</ul>
+<p>لا يحتوي MediRappel على <strong>إعلانات ولا أدوات تحليل ولا متتبّعات</strong>، ولا يبيع بياناتك أو يشاركها.</p>
+<h2>3. الأذونات</h2>
+<ul>
+  <li><strong>الإشعارات والمنبّهات الدقيقة</strong>: لعرض التذكيرات في وقتها؛ دون المنبّهات الدقيقة قد تتأخر التذكيرات قليلاً.</li>
+  <li><strong>الكاميرا</strong>: لمسح باركود العلبة، فقط عند فتح الماسح.</li>
+  <li><strong>الإنترنت</strong>: تسجيل الدخول، النسخ الاحتياطي، تنزيل الكتالوج.</li>
+  <li><strong>التشغيل عند الإقلاع</strong>: لإعادة جدولة التذكيرات بعد إعادة تشغيل الهاتف.</li>
+</ul>
+<h2>4. الاحتفاظ والحذف</h2>
+<p>تبقى البيانات على الجهاز حتى تحذفها. داخل التطبيق: <em>الإعدادات ← حذف البيانات المحلية</em> يمحو نهائياً كل بيانات الحساب على الجهاز ويلغي تذكيراته. إلغاء تثبيت التطبيق يمحو القاعدة المحلية أيضاً. لحذف نسخة Drive: Google Drive (الويب) ← <em>الإعدادات ← إدارة التطبيقات ← MediRappel ← حذف بيانات التطبيق المخفية</em>. راجع أيضاً <a href="account-deletion.html">صفحة حذف البيانات</a>.</p>
+<h2>5. تنبيه طبي</h2>
+<p>MediRappel أداة تذكير شخصية، لا تشخّص ولا تصف علاجاً. اتبع دائماً نصيحة طبيبك أو الصيدلي.</p>
+<h2>6. الأطفال</h2>
+<p>التطبيق غير موجّه للأطفال، والملفات العائلية يديرها البالغ صاحب الحساب.</p>
+<h2>7. التواصل</h2>
+<p>المطوّر: TAHRI Farouk — <a href="mailto:farouktahri27@gmail.com">farouktahri27@gmail.com</a></p>
+</section>
+</body>
+</html>
